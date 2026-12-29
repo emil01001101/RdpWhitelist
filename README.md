@@ -58,3 +58,7 @@ There is no telemetry. If you use country entries, the service downloads the cou
 - [How it works](docs/ARCHITECTURE.md)
 - [Building, testing and releasing](docs/DEVELOPMENT.md)
 - [Changelog](CHANGELOG.md)
+
+## License
+
+[MIT](LICENSE)
